@@ -21,7 +21,7 @@ if not os.path.exists(input_file_path):
 with open(input_file_path, 'r') as reader:
     puzzle_input =  [puzzle_line for puzzle_line in reader.read().split('\n')][0]
 
-def part_1():    
+def part_1():
     return len([direction for direction in puzzle_input if direction == '(']) - len([direction for direction in puzzle_input if direction == ')'])
 
 def part_2():
